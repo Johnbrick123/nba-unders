@@ -1,7 +1,7 @@
 {
- "date": "2026-11-23",
- "data_through": "2026-11-22",
- "current_n": 496,
+ "date": "2026-11-30",
+ "data_through": "2026-11-29",
+ "current_n": 592,
  "model_version": 1,
  "current": {
   "off": 0.2,
@@ -31,23 +31,23 @@
   "l5": 0.15
  },
  "metrics": {
-  "val_n": 496,
-  "val_cur": 0.6549,
-  "val_new": 0.6575,
-  "val_target": 0.6575,
+  "val_n": 592,
+  "val_cur": 0.6441,
+  "val_new": 0.6458,
+  "val_target": 0.6458,
   "prev_cur": 0.6685,
   "prev_new": 0.6666
  },
  "measured": {
-  "home": 1.0085,
-  "away": 0.9866,
-  "fatigueK": 0.0357,
-  "oppFatigueK": 0.024,
-  "availK": 0.0804,
+  "home": 1.0082,
+  "away": 0.9864,
+  "fatigueK": 0.0347,
+  "oppFatigueK": 0.0245,
+  "availK": 0.0801,
   "sdTeam": 11.69,
-  "sdGame": 18.91
+  "sdGame": 18.9
  },
- "decision": "waiting",
- "reason": "Only 496 team-games played this season; changes need 500. The fit is shown for reference.",
+ "decision": "kept",
+ "reason": "New weights didn't beat the current ones on the last 42 days (0.646 vs 0.644).",
  "alerts": []
 }
