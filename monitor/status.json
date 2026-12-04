@@ -1,10 +1,10 @@
 {
  "season": "2026-27",
- "logged": 578,
- "graded": 572,
- "lined": 568,
- "today": "2026-12-03",
- "built": "2026-12-03 20:06",
+ "logged": 582,
+ "graded": 578,
+ "lined": 574,
+ "today": "2026-12-04",
+ "built": "2026-12-04 03:57",
  "model_version": 1,
  "weights": {
   "off": 0.2,
@@ -22,15 +22,15 @@
   "base_pts": 114.6,
   "base_under_implied": 0.486
  },
- "avg_pts": 112.3479020979021,
- "avg_proj": 114.2132867132867,
- "ot_share": 0.045454545454545456,
- "under_rate": 0.5492957746478874,
- "avg_line": 112.98415492957747,
- "auc": 0.47394581330128205,
- "auc_lo": 0.426351056557102,
- "auc_hi": 0.5215405700454622,
- "auc_edge": 0.4282852564102564,
+ "avg_pts": 112.38062283737024,
+ "avg_proj": 114.2544982698962,
+ "ot_share": 0.04498269896193772,
+ "under_rate": 0.5487804878048781,
+ "avg_line": 113.0130662020906,
+ "auc": 0.4718575718575719,
+ "auc_lo": 0.4245362162957952,
+ "auc_hi": 0.5191789274193486,
+ "auc_edge": 0.43097383097383096,
  "bands": [
   {
    "band": "Under 30",
@@ -48,57 +48,57 @@
   },
   {
    "band": "40\u201350",
-   "n": 140,
-   "under": 0.5285714285714286,
-   "pts": 109.45714285714286,
-   "resid": -0.975
+   "n": 141,
+   "under": 0.524822695035461,
+   "pts": 109.45390070921985,
+   "resid": -0.9609929078014184
   },
   {
    "band": "50\u201360",
-   "n": 154,
-   "under": 0.551948051948052,
-   "pts": 113.4090909090909,
-   "resid": -0.6785714285714286
+   "n": 155,
+   "under": 0.5483870967741935,
+   "pts": 113.45806451612903,
+   "resid": -0.6064516129032258
   },
   {
    "band": "60\u201370",
-   "n": 100,
-   "under": 0.51,
-   "pts": 117.22,
-   "resid": -0.025
+   "n": 102,
+   "under": 0.5196078431372549,
+   "pts": 117.09803921568627,
+   "resid": -0.14705882352941177
   },
   {
    "band": "70+",
-   "n": 63,
-   "under": 0.6825396825396826,
-   "pts": 117.9047619047619,
-   "resid": -2.9761904761904763
+   "n": 65,
+   "under": 0.676923076923077,
+   "pts": 117.98461538461538,
+   "resid": -2.8923076923076922
   }
  ],
  "edges": [
   {
    "edge": "\u2264\u22124",
-   "n": 59,
-   "under": 0.6440677966101694,
-   "under_lo": 0.5165525967226601,
-   "pts": 107.84745762711864,
-   "line": 109.76271186440678
+   "n": 60,
+   "under": 0.6333333333333333,
+   "under_lo": 0.5068276736679672,
+   "pts": 108.13333333333334,
+   "line": 109.95
   },
   {
    "edge": "\u22124\u2026\u22122",
-   "n": 137,
-   "under": 0.6058394160583942,
-   "under_lo": 0.5221948964164917,
-   "pts": 109.88321167883211,
-   "line": 111.10583941605839
+   "n": 139,
+   "under": 0.60431654676259,
+   "under_lo": 0.5212692719542503,
+   "pts": 109.92086330935251,
+   "line": 111.13669064748201
   },
   {
    "edge": "\u22122\u20260",
-   "n": 215,
-   "under": 0.5627906976744186,
-   "under_lo": 0.4959574369339652,
-   "pts": 112.5906976744186,
-   "line": 113.51162790697674
+   "n": 218,
+   "under": 0.5642201834862385,
+   "under_lo": 0.4978468237060096,
+   "pts": 112.61467889908256,
+   "line": 113.54128440366972
   },
   {
    "edge": "0\u20262",
@@ -146,9 +146,9 @@
   },
   {
    "label": "Missing 15%+ of scoring",
-   "n": 300,
-   "under": 0.5166666666666667,
-   "resid": -0.205
+   "n": 303,
+   "under": 0.5181518151815182,
+   "resid": -0.24092409240924093
   },
   {
    "label": "Opp fatigue 30+",
@@ -170,21 +170,21 @@
   },
   {
    "label": "Blowout spread (10+)",
-   "n": 110,
-   "under": 0.5636363636363636,
-   "resid": -0.7227272727272728
+   "n": 114,
+   "under": 0.5526315789473685,
+   "resid": -0.5657894736842105
   },
   {
    "label": "Matchup OVER (top-10 O vs bottom-10 D)",
-   "n": 67,
-   "under": 0.6119402985074627,
-   "resid": -1.671641791044776
+   "n": 69,
+   "under": 0.6086956521739131,
+   "resid": -1.6304347826086956
   },
   {
    "label": "Matchup UNDER (bottom-10 O vs top-10 D)",
-   "n": 72,
-   "under": 0.4861111111111111,
-   "resid": 0.6875
+   "n": 73,
+   "under": 0.4794520547945205,
+   "resid": 0.6917808219178082
   },
   {
    "label": "Matchup STRENGTH (top-10 O vs top-10 D)",
@@ -203,63 +203,63 @@
   {
    "key": "off",
    "label": "Offense",
-   "n": 568,
-   "rho": -0.052999788112907176,
-   "ci": 0.08245781973468756,
+   "n": 574,
+   "rho": -0.054711321701641724,
+   "ci": 0.0820234471624627,
    "backtest": -0.0213,
    "weight": 0.2
   },
   {
    "key": "def",
    "label": "Opp defense",
-   "n": 568,
-   "rho": -0.03549100934275764,
-   "ci": 0.08245781973468756,
+   "n": 574,
+   "rho": -0.03612832338153893,
+   "ci": 0.0820234471624627,
    "backtest": 0.0001,
    "weight": 0.25
   },
   {
    "key": "pace",
    "label": "Pace",
-   "n": 568,
-   "rho": -0.03192266736604352,
-   "ci": 0.08245781973468756,
+   "n": 574,
+   "rho": -0.030533111741228778,
+   "ci": 0.0820234471624627,
    "backtest": -0.0002,
    "weight": 0.25
   },
   {
    "key": "fatigue",
    "label": "Rest",
-   "n": 568,
-   "rho": -0.011343683093387437,
-   "ci": 0.08245781973468756,
+   "n": 574,
+   "rho": -0.012154661319539451,
+   "ci": 0.0820234471624627,
    "backtest": 0.0096,
    "weight": 0.05
   },
   {
    "key": "oppFatigue",
    "label": "Opp rest",
-   "n": 568,
-   "rho": -0.028137440855969833,
-   "ci": 0.08245781973468756,
+   "n": 574,
+   "rho": -0.027791494600473202,
+   "ci": 0.0820234471624627,
    "backtest": 0.0143,
    "weight": 0.05
   },
   {
    "key": "avail",
    "label": "Availability",
-   "n": 568,
-   "rho": -0.020777499897031818,
-   "ci": 0.08245781973468756,
+   "n": 574,
+   "rho": -0.01811963727483991,
+   "ci": 0.0820234471624627,
    "backtest": -0.0065,
    "weight": 0.1
   },
   {
    "key": "l5",
    "label": "Pts L5",
-   "n": 550,
-   "rho": -0.002924534897995588,
-   "ci": 0.0838035484625665,
+   "n": 556,
+   "rho": -0.009663701991079184,
+   "ci": 0.08334767809026221,
    "backtest": -0.0214,
    "weight": 0.1
   }
@@ -269,21 +269,33 @@
   "under": 0.5084745762711864
  },
  "green": {
-  "n": 100,
-  "over": 0.4
+  "n": 104,
+  "over": 0.3942307692307692
  },
  "recent_bias": {
   "n": 300,
-  "diff": -2.1326666666666796,
-  "z": -3.0796114735299476
+  "diff": -2.0633333333333326,
+  "z": -3.0090320389144374
  },
  "days": [
   {
+   "date": "2026-12-04",
+   "rows": 4,
+   "graded": 0,
+   "proj": 114.175,
+   "pts": null,
+   "red_n": 0,
+   "red_under": 0,
+   "edge_n": 0,
+   "edge_under": 0,
+   "no_line": 0
+  },
+  {
    "date": "2026-12-03",
    "rows": 6,
-   "graded": 0,
+   "graded": 6,
    "proj": 118.18333333333334,
-   "pts": null,
+   "pts": 115.5,
    "red_n": 0,
    "red_under": 0,
    "edge_n": 0,
@@ -433,33 +445,21 @@
    "edge_n": 0,
    "edge_under": 0,
    "no_line": 0
-  },
-  {
-   "date": "2026-11-19",
-   "rows": 8,
-   "graded": 8,
-   "proj": 112.45,
-   "pts": 112.375,
-   "red_n": 2,
-   "red_under": 0,
-   "edge_n": 1,
-   "edge_under": 0,
-   "no_line": 0
   }
  ],
- "games_today": 3,
+ "games_today": 2,
  "alerts": [
   {
    "key": "ranking-drop",
    "level": "action",
    "title": "The score is ranking games worse than the backtest",
-   "body": "Season-to-date ranking accuracy against the book line is 47.4% (95% range 42.6%\u201352.2%, n=568). The backtest's worst season was 63.0%. Something changed: league scoring, a broken input, or weights that no longer fit. See the Inputs table on the monitor page."
+   "body": "Season-to-date ranking accuracy against the book line is 47.2% (95% range 42.5%\u201351.9%, n=574). The backtest's worst season was 63.0%. Something changed: league scoring, a broken input, or weights that no longer fit. See the Inputs table on the monitor page."
   },
   {
    "key": "projection-bias",
    "level": "watch",
    "title": "Projections are running high by 2.1 points",
-   "body": "Over the last 300 graded team-games, teams averaged 111.7 points against 113.8 projected. League scoring may have shifted. The board's league average updates as games are played, so this often fixes itself; if it persists two weeks, the projection shrink in model.json should be refit."
+   "body": "Over the last 300 graded team-games, teams averaged 111.9 points against 113.9 projected. League scoring may have shifted. The board's league average updates as games are played, so this often fixes itself; if it persists two weeks, the projection shrink in model.json should be refit."
   }
  ]
 }
