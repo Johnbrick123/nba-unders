@@ -1,10 +1,10 @@
 {
  "season": "2026-27",
  "logged": 582,
- "graded": 578,
- "lined": 574,
+ "graded": 580,
+ "lined": 576,
  "today": "2026-12-04",
- "built": "2026-12-04 03:57",
+ "built": "2026-12-04 22:40",
  "model_version": 1,
  "weights": {
   "off": 0.2,
@@ -22,15 +22,15 @@
   "base_pts": 114.6,
   "base_under_implied": 0.486
  },
- "avg_pts": 112.38062283737024,
- "avg_proj": 114.2544982698962,
- "ot_share": 0.04498269896193772,
- "under_rate": 0.5487804878048781,
- "avg_line": 113.0130662020906,
- "auc": 0.4718575718575719,
- "auc_lo": 0.4245362162957952,
- "auc_hi": 0.5191789274193486,
- "auc_edge": 0.43097383097383096,
+ "avg_pts": 112.34655172413792,
+ "avg_proj": 114.2551724137931,
+ "ot_share": 0.04482758620689655,
+ "under_rate": 0.5503472222222222,
+ "avg_line": 113.01388888888889,
+ "auc": 0.4712556179433151,
+ "auc_lo": 0.42401047989397617,
+ "auc_hi": 0.518500755992654,
+ "auc_edge": 0.4312875290793272,
  "bands": [
   {
    "band": "Under 30",
@@ -55,10 +55,10 @@
   },
   {
    "band": "50\u201360",
-   "n": 155,
-   "under": 0.5483870967741935,
-   "pts": 113.45806451612903,
-   "resid": -0.6064516129032258
+   "n": 157,
+   "under": 0.554140127388535,
+   "pts": 113.31847133757962,
+   "resid": -0.7356687898089171
   },
   {
    "band": "60\u201370",
@@ -86,11 +86,11 @@
   },
   {
    "edge": "\u22124\u2026\u22122",
-   "n": 139,
-   "under": 0.60431654676259,
-   "under_lo": 0.5212692719542503,
-   "pts": 109.92086330935251,
-   "line": 111.13669064748201
+   "n": 140,
+   "under": 0.6071428571428571,
+   "under_lo": 0.5244165545155075,
+   "pts": 109.9,
+   "line": 111.14642857142857
   },
   {
    "edge": "\u22122\u20260",
@@ -102,11 +102,11 @@
   },
   {
    "edge": "0\u20262",
-   "n": 111,
-   "under": 0.46846846846846846,
-   "under_lo": 0.3782506952330096,
-   "pts": 115.0,
-   "line": 114.6981981981982
+   "n": 112,
+   "under": 0.4732142857142857,
+   "under_lo": 0.383176074674878,
+   "pts": 114.84821428571429,
+   "line": 114.69196428571429
   },
   {
    "edge": "2\u20264",
@@ -134,27 +134,27 @@
   },
   {
    "label": "3rd game in 4 days",
-   "n": 152,
-   "under": 0.5526315789473685,
-   "resid": -1.1513157894736843
+   "n": 154,
+   "under": 0.5584415584415584,
+   "resid": -1.275974025974026
   },
   {
    "label": "Fatigue 30+",
-   "n": 205,
-   "under": 0.5414634146341464,
-   "resid": -0.6731707317073171
+   "n": 207,
+   "under": 0.5458937198067633,
+   "resid": -0.7705314009661836
   },
   {
    "label": "Missing 15%+ of scoring",
-   "n": 303,
-   "under": 0.5181518151815182,
-   "resid": -0.24092409240924093
+   "n": 305,
+   "under": 0.521311475409836,
+   "resid": -0.30983606557377047
   },
   {
    "label": "Opp fatigue 30+",
-   "n": 205,
-   "under": 0.5463414634146342,
-   "resid": -0.7146341463414634
+   "n": 207,
+   "under": 0.5507246376811594,
+   "resid": -0.8115942028985508
   },
   {
    "label": "Rested vs opp on back-to-back",
@@ -164,9 +164,9 @@
   },
   {
    "label": "Pick-em game (spread within 2.5)",
-   "n": 114,
-   "under": 0.6052631578947368,
-   "resid": -1.986842105263158
+   "n": 116,
+   "under": 0.6120689655172413,
+   "resid": -2.1379310344827585
   },
   {
    "label": "Blowout spread (10+)",
@@ -203,63 +203,63 @@
   {
    "key": "off",
    "label": "Offense",
-   "n": 574,
-   "rho": -0.054711321701641724,
-   "ci": 0.0820234471624627,
+   "n": 576,
+   "rho": -0.05454528601119642,
+   "ci": 0.08188017465629394,
    "backtest": -0.0213,
    "weight": 0.2
   },
   {
    "key": "def",
    "label": "Opp defense",
-   "n": 574,
-   "rho": -0.03612832338153893,
-   "ci": 0.0820234471624627,
+   "n": 576,
+   "rho": -0.032968921309725355,
+   "ci": 0.08188017465629394,
    "backtest": 0.0001,
    "weight": 0.25
   },
   {
    "key": "pace",
    "label": "Pace",
-   "n": 574,
-   "rho": -0.030533111741228778,
-   "ci": 0.0820234471624627,
+   "n": 576,
+   "rho": -0.03477417656740135,
+   "ci": 0.08188017465629394,
    "backtest": -0.0002,
    "weight": 0.25
   },
   {
    "key": "fatigue",
    "label": "Rest",
-   "n": 574,
-   "rho": -0.012154661319539451,
-   "ci": 0.0820234471624627,
+   "n": 576,
+   "rho": -0.00947356902395509,
+   "ci": 0.08188017465629394,
    "backtest": 0.0096,
    "weight": 0.05
   },
   {
    "key": "oppFatigue",
    "label": "Opp rest",
-   "n": 574,
-   "rho": -0.027791494600473202,
-   "ci": 0.0820234471624627,
+   "n": 576,
+   "rho": -0.029702554151429708,
+   "ci": 0.08188017465629394,
    "backtest": 0.0143,
    "weight": 0.05
   },
   {
    "key": "avail",
    "label": "Availability",
-   "n": 574,
-   "rho": -0.01811963727483991,
-   "ci": 0.0820234471624627,
+   "n": 576,
+   "rho": -0.018266308672151708,
+   "ci": 0.08188017465629394,
    "backtest": -0.0065,
    "weight": 0.1
   },
   {
    "key": "l5",
    "label": "Pts L5",
-   "n": 556,
-   "rho": -0.009663701991079184,
-   "ci": 0.08334767809026221,
+   "n": 558,
+   "rho": -0.006533343449486108,
+   "ci": 0.08319736655568974,
    "backtest": -0.0214,
    "weight": 0.1
   }
@@ -274,16 +274,16 @@
  },
  "recent_bias": {
   "n": 300,
-  "diff": -2.0633333333333326,
-  "z": -3.0090320389144374
+  "diff": -2.0789999999999793,
+  "z": -3.0309185369035614
  },
  "days": [
   {
    "date": "2026-12-04",
    "rows": 4,
-   "graded": 0,
+   "graded": 2,
    "proj": 114.175,
-   "pts": null,
+   "pts": 102.5,
    "red_n": 0,
    "red_under": 0,
    "edge_n": 0,
@@ -453,7 +453,7 @@
    "key": "ranking-drop",
    "level": "action",
    "title": "The score is ranking games worse than the backtest",
-   "body": "Season-to-date ranking accuracy against the book line is 47.2% (95% range 42.5%\u201351.9%, n=574). The backtest's worst season was 63.0%. Something changed: league scoring, a broken input, or weights that no longer fit. See the Inputs table on the monitor page."
+   "body": "Season-to-date ranking accuracy against the book line is 47.1% (95% range 42.4%\u201351.9%, n=576). The backtest's worst season was 63.0%. Something changed: league scoring, a broken input, or weights that no longer fit. See the Inputs table on the monitor page."
   },
   {
    "key": "projection-bias",
