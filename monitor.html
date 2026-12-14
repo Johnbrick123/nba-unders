@@ -142,4 +142,5 @@ $('#hist').innerHTML=H.length?`<thead><tr><th class="l">Version</th><th class="l
   [...H].reverse().map(h=>`<tr><td class="l">v${h.version}</td><td class="l">${h.date}</td>${WK.map(k=>`<td>${Math.round(((h.weights||{})[k]||0)*100)}%</td>`).join('')}<td class="wrap">${h.why||''}</td></tr>`).join('')}</tbody>`
   :`<thead><tr><th class="l">Weights</th>${WK.map(k=>`<th>${WL[k]}</th>`).join('')}</tr></thead><tbody><tr><td class="l">v${S.model_version==null?'—':S.model_version}</td>${WK.map(k=>`<td>${Math.round(((S.weights||{})[k]||0)*100)}%</td>`).join('')}</tr></tbody>`;
 </script>
+<script data-goatcounter="https://johnbrickpicks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
