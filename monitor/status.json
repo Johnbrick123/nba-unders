@@ -1,10 +1,10 @@
 {
  "season": "2026-27",
  "logged": 668,
- "graded": 656,
- "lined": 652,
+ "graded": 666,
+ "lined": 662,
  "today": "2026-12-13",
- "built": "2026-12-13 08:28",
+ "built": "2026-12-13 23:25",
  "model_version": 1,
  "weights": {
   "off": 0.2,
@@ -22,43 +22,43 @@
   "base_pts": 114.6,
   "base_under_implied": 0.486
  },
- "avg_pts": 112.3201219512195,
- "avg_proj": 114.16859756097561,
- "ot_share": 0.042682926829268296,
- "under_rate": 0.5398773006134969,
- "avg_line": 112.83435582822086,
- "auc": 0.4692518939393939,
- "auc_lo": 0.4249344674003522,
- "auc_hi": 0.5135693204784356,
- "auc_edge": 0.4330350378787879,
+ "avg_pts": 112.3078078078078,
+ "avg_proj": 114.1340840840841,
+ "ot_share": 0.04504504504504504,
+ "under_rate": 0.5377643504531722,
+ "avg_line": 112.79380664652568,
+ "auc": 0.46547973121833003,
+ "auc_lo": 0.4215444405239842,
+ "auc_hi": 0.5094150219126758,
+ "auc_edge": 0.4314551663361974,
  "bands": [
   {
    "band": "Under 30",
-   "n": 30,
-   "under": 0.4,
-   "pts": 106.96666666666667,
-   "resid": 3.4
+   "n": 31,
+   "under": 0.3870967741935484,
+   "pts": 106.90322580645162,
+   "resid": 3.370967741935484
   },
   {
    "band": "30\u201340",
-   "n": 98,
-   "under": 0.5612244897959183,
-   "pts": 106.20408163265306,
-   "resid": -0.8010204081632653
+   "n": 99,
+   "under": 0.5656565656565656,
+   "pts": 106.20202020202021,
+   "resid": -0.803030303030303
   },
   {
    "band": "40\u201350",
-   "n": 157,
-   "under": 0.5159235668789809,
-   "pts": 109.68152866242038,
-   "resid": -0.5859872611464968
+   "n": 162,
+   "under": 0.5061728395061729,
+   "pts": 109.82098765432099,
+   "resid": -0.4382716049382716
   },
   {
    "band": "50\u201360",
-   "n": 181,
-   "under": 0.5359116022099447,
-   "pts": 113.7292817679558,
-   "resid": -0.26795580110497236
+   "n": 183,
+   "under": 0.5355191256830601,
+   "pts": 113.72131147540983,
+   "resid": -0.25136612021857924
   },
   {
    "band": "60\u201370",
@@ -69,44 +69,44 @@
   },
   {
    "band": "70+",
-   "n": 69,
-   "under": 0.6666666666666666,
-   "pts": 118.40579710144928,
-   "resid": -2.4057971014492754
+   "n": 70,
+   "under": 0.6714285714285714,
+   "pts": 118.24285714285715,
+   "resid": -2.5357142857142856
   }
  ],
  "edges": [
   {
    "edge": "\u2264\u22124",
-   "n": 73,
-   "under": 0.6301369863013698,
-   "under_lo": 0.5154917299781843,
-   "pts": 107.58904109589041,
-   "line": 109.57534246575342
+   "n": 75,
+   "under": 0.6266666666666667,
+   "under_lo": 0.5135475597239507,
+   "pts": 107.69333333333333,
+   "line": 109.56666666666666
   },
   {
    "edge": "\u22124\u2026\u22122",
-   "n": 164,
-   "under": 0.5914634146341463,
-   "under_lo": 0.5149725895781712,
-   "pts": 109.82317073170732,
-   "line": 110.85975609756098
+   "n": 167,
+   "under": 0.592814371257485,
+   "under_lo": 0.5170236617608532,
+   "pts": 109.8443113772455,
+   "line": 110.90419161676647
   },
   {
    "edge": "\u22122\u20260",
-   "n": 241,
-   "under": 0.5560165975103735,
-   "under_lo": 0.4928956207976449,
-   "pts": 112.6804979253112,
-   "line": 113.51244813278008
+   "n": 243,
+   "under": 0.551440329218107,
+   "under_lo": 0.4885896720573679,
+   "pts": 112.63786008230453,
+   "line": 113.44855967078189
   },
   {
    "edge": "0\u20262",
-   "n": 127,
-   "under": 0.44881889763779526,
-   "under_lo": 0.3650835857973957,
-   "pts": 115.48818897637796,
-   "line": 114.74015748031496
+   "n": 130,
+   "under": 0.4461538461538462,
+   "under_lo": 0.36346864778647375,
+   "pts": 115.46923076923076,
+   "line": 114.6423076923077
   },
   {
    "edge": "2\u20264",
@@ -146,9 +146,9 @@
   },
   {
    "label": "Missing 15%+ of scoring",
-   "n": 339,
-   "under": 0.5162241887905604,
-   "resid": -0.3200589970501475
+   "n": 344,
+   "under": 0.5145348837209303,
+   "resid": -0.29651162790697677
   },
   {
    "label": "Opp fatigue 30+",
@@ -164,33 +164,33 @@
   },
   {
    "label": "Pick-em game (spread within 2.5)",
-   "n": 148,
-   "under": 0.581081081081081,
-   "resid": -1.7905405405405406
+   "n": 150,
+   "under": 0.58,
+   "resid": -1.69
   },
   {
    "label": "Blowout spread (10+)",
-   "n": 118,
-   "under": 0.559322033898305,
-   "resid": -0.5720338983050848
+   "n": 120,
+   "under": 0.5583333333333333,
+   "resid": -0.6
   },
   {
    "label": "Matchup OVER (top-10 O vs bottom-10 D)",
-   "n": 77,
-   "under": 0.6103896103896104,
-   "resid": -1.3246753246753247
+   "n": 80,
+   "under": 0.6125,
+   "resid": -1.3875
   },
   {
    "label": "Matchup UNDER (bottom-10 O vs top-10 D)",
-   "n": 79,
-   "under": 0.45569620253164556,
-   "resid": 1.1645569620253164
+   "n": 82,
+   "under": 0.43902439024390244,
+   "resid": 1.3841463414634145
   },
   {
    "label": "Matchup STRENGTH (top-10 O vs top-10 D)",
-   "n": 73,
-   "under": 0.6301369863013698,
-   "resid": -3.0342465753424657
+   "n": 74,
+   "under": 0.6216216216216216,
+   "resid": -2.97972972972973
   },
   {
    "label": "Matchup WEAK (bottom-10 O vs bottom-10 D)",
@@ -203,89 +203,89 @@
   {
    "key": "off",
    "label": "Offense",
-   "n": 652,
-   "rho": -0.0636560919940808,
-   "ci": 0.07693672985392824,
+   "n": 662,
+   "rho": -0.06845345831866621,
+   "ci": 0.07635075993889874,
    "backtest": -0.0224,
    "weight": 0.2
   },
   {
    "key": "def",
    "label": "Opp defense",
-   "n": 652,
-   "rho": -0.03055817356644903,
-   "ci": 0.07693672985392824,
+   "n": 662,
+   "rho": -0.03663877147597076,
+   "ci": 0.07635075993889874,
    "backtest": -0.0014,
    "weight": 0.25
   },
   {
    "key": "pace",
    "label": "Pace",
-   "n": 652,
-   "rho": -0.04059246749579188,
-   "ci": 0.07693672985392824,
+   "n": 662,
+   "rho": -0.04255977107385811,
+   "ci": 0.07635075993889874,
    "backtest": -0.0013,
    "weight": 0.25
   },
   {
    "key": "fatigue",
    "label": "Rest",
-   "n": 652,
-   "rho": 0.0011024774588424347,
-   "ci": 0.07693672985392824,
+   "n": 662,
+   "rho": 0.008070437898143261,
+   "ci": 0.07635075993889874,
    "backtest": 0.0093,
    "weight": 0.05
   },
   {
    "key": "oppFatigue",
    "label": "Opp rest",
-   "n": 652,
-   "rho": -0.03670427557731303,
-   "ci": 0.07693672985392824,
+   "n": 662,
+   "rho": -0.038243774924889874,
+   "ci": 0.07635075993889874,
    "backtest": 0.0138,
    "weight": 0.05
   },
   {
    "key": "avail",
    "label": "Availability",
-   "n": 652,
-   "rho": -0.001903400944666797,
-   "ci": 0.07693672985392824,
+   "n": 662,
+   "rho": -0.003713508137677127,
+   "ci": 0.07635075993889874,
    "backtest": -0.0062,
    "weight": 0.1
   },
   {
    "key": "l5",
    "label": "Pts L5",
-   "n": 634,
-   "rho": -0.0022695759709351407,
-   "ci": 0.07802636800848722,
+   "n": 644,
+   "rho": -0.003886416858844901,
+   "ci": 0.0774153455422697,
    "backtest": -0.0216,
    "weight": 0.1
   }
  ],
  "red": {
-  "n": 70,
-  "under": 0.4857142857142857
+  "n": 72,
+  "under": 0.4861111111111111
  },
  "green": {
-  "n": 114,
-  "over": 0.40350877192982454
+  "n": 115,
+  "over": 0.4
  },
  "recent_bias": {
   "n": 300,
-  "diff": -2.854666666666674,
-  "z": -4.156799998638468
+  "diff": -2.7630000000000052,
+  "z": -4.068372562812711
  },
  "days": [
   {
    "date": "2026-12-13",
    "rows": 12,
-   "graded": 0,
+   "graded": 10,
    "proj": 112.77499999999999,
-   "pts": null,
-   "red_n": 0,
-   "red_under": 0,
+   "pts": 111.5,
+   "red_n": 2,
+   "red_under": 1,
    "edge_n": 0,
    "edge_under": 0,
    "no_line": 0
@@ -453,12 +453,12 @@
    "key": "ranking-drop",
    "level": "action",
    "title": "The score is ranking games worse than the backtest",
-   "body": "Season-to-date ranking accuracy against the book line is 46.9% (95% range 42.5%\u201351.4%, n=652). The backtest's worst season was 63.0%. Something changed: league scoring, a broken input, or weights that no longer fit. See the Inputs table on the monitor page."
+   "body": "Season-to-date ranking accuracy against the book line is 46.5% (95% range 42.2%\u201350.9%, n=662). The backtest's worst season was 63.0%. Something changed: league scoring, a broken input, or weights that no longer fit. See the Inputs table on the monitor page."
   },
   {
    "key": "projection-bias",
    "level": "watch",
-   "title": "Projections are running high by 2.9 points",
+   "title": "Projections are running high by 2.8 points",
    "body": "Over the last 300 graded team-games, teams averaged 110.8 points against 113.6 projected. League scoring may have shifted. The board's league average updates as games are played, so this often fixes itself; if it persists two weeks, the projection shrink in model.json should be refit."
   }
  ]
