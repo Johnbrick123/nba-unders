@@ -1,10 +1,10 @@
 {
  "season": "2026-27",
  "logged": 720,
- "graded": 692,
- "lined": 688,
+ "graded": 694,
+ "lined": 690,
  "today": "2026-12-16",
- "built": "2026-12-16 01:36",
+ "built": "2026-12-16 06:44",
  "model_version": 2,
  "weights": {
   "off": 0.15,
@@ -22,15 +22,15 @@
   "base_pts": 114.6,
   "base_under_implied": 0.486
  },
- "avg_pts": 112.40317919075144,
- "avg_proj": 114.1085260115607,
- "ot_share": 0.04335260115606936,
- "under_rate": 0.5319767441860465,
- "avg_line": 112.72529069767442,
- "auc": 0.46312748192648406,
- "auc_lo": 0.4200771233707445,
- "auc_hi": 0.5061778404822237,
- "auc_edge": 0.43801547703899807,
+ "avg_pts": 112.41210374639769,
+ "avg_proj": 114.11325648414986,
+ "ot_share": 0.043227665706051875,
+ "under_rate": 0.5318840579710145,
+ "avg_line": 112.73840579710145,
+ "auc": 0.46359065639736463,
+ "auc_lo": 0.420598706577027,
+ "auc_hi": 0.5065826062177022,
+ "auc_edge": 0.4375195080183228,
  "bands": [
   {
    "band": "Under 30",
@@ -55,10 +55,10 @@
   },
   {
    "band": "50\u201360",
-   "n": 190,
-   "under": 0.531578947368421,
-   "pts": 113.74736842105263,
-   "resid": -0.14210526315789473
+   "n": 192,
+   "under": 0.53125,
+   "pts": 113.765625,
+   "resid": -0.15885416666666666
   },
   {
    "band": "60\u201370",
@@ -102,19 +102,19 @@
   },
   {
    "edge": "0\u20262",
-   "n": 133,
-   "under": 0.45112781954887216,
-   "under_lo": 0.3691141956077144,
-   "pts": 115.51127819548873,
-   "line": 114.64285714285714
+   "n": 134,
+   "under": 0.4552238805970149,
+   "under_lo": 0.3733267283996149,
+   "pts": 115.4776119402985,
+   "line": 114.65298507462687
   },
   {
    "edge": "2\u20264",
-   "n": 42,
-   "under": 0.40476190476190477,
-   "under_lo": 0.27042647671209086,
-   "pts": 117.21428571428571,
-   "line": 115.88095238095238
+   "n": 43,
+   "under": 0.3953488372093023,
+   "under_lo": 0.263651061984564,
+   "pts": 117.27906976744185,
+   "line": 115.94186046511628
   },
   {
    "edge": "4+",
@@ -146,9 +146,9 @@
   },
   {
    "label": "Missing 15%+ of scoring",
-   "n": 356,
-   "under": 0.5084269662921348,
-   "resid": -0.03089887640449438
+   "n": 357,
+   "under": 0.5098039215686274,
+   "resid": -0.04481792717086835
   },
   {
    "label": "Opp fatigue 30+",
@@ -164,9 +164,9 @@
   },
   {
    "label": "Pick-em game (spread within 2.5)",
-   "n": 158,
-   "under": 0.569620253164557,
-   "resid": -1.1803797468354431
+   "n": 160,
+   "under": 0.56875,
+   "resid": -1.1875
   },
   {
    "label": "Blowout spread (10+)",
@@ -188,9 +188,9 @@
   },
   {
    "label": "Matchup STRENGTH (top-10 O vs top-10 D)",
-   "n": 77,
-   "under": 0.6103896103896104,
-   "resid": -2.7142857142857144
+   "n": 78,
+   "under": 0.6025641025641025,
+   "resid": -2.66025641025641
   },
   {
    "label": "Matchup WEAK (bottom-10 O vs bottom-10 D)",
@@ -203,63 +203,63 @@
   {
    "key": "off",
    "label": "Offense",
-   "n": 688,
-   "rho": -0.06576099216989582,
-   "ci": 0.07488775055028526,
+   "n": 690,
+   "rho": -0.06491396393290143,
+   "ci": 0.07477866418421854,
    "backtest": -0.0232,
    "weight": 0.15
   },
   {
    "key": "def",
    "label": "Opp defense",
-   "n": 688,
-   "rho": -0.040647559227493225,
-   "ci": 0.07488775055028526,
+   "n": 690,
+   "rho": -0.041523777215837075,
+   "ci": 0.07477866418421854,
    "backtest": -0.0014,
    "weight": 0.3
   },
   {
    "key": "pace",
    "label": "Pace",
-   "n": 688,
-   "rho": -0.04317360756664137,
-   "ci": 0.07488775055028526,
+   "n": 690,
+   "rho": -0.04343212341646679,
+   "ci": 0.07477866418421854,
    "backtest": -0.0021,
    "weight": 0.25
   },
   {
    "key": "fatigue",
    "label": "Rest",
-   "n": 688,
-   "rho": 0.013148996219438021,
-   "ci": 0.07488775055028526,
+   "n": 690,
+   "rho": 0.012131015634837957,
+   "ci": 0.07477866418421854,
    "backtest": 0.0098,
    "weight": 0.05
   },
   {
    "key": "oppFatigue",
    "label": "Opp rest",
-   "n": 688,
-   "rho": -0.03984914148978071,
-   "ci": 0.07488775055028526,
+   "n": 690,
+   "rho": -0.04048614020148298,
+   "ci": 0.07477866418421854,
    "backtest": 0.0139,
    "weight": 0.05
   },
   {
    "key": "avail",
    "label": "Availability",
-   "n": 688,
-   "rho": -0.011962846224202128,
-   "ci": 0.07488775055028526,
+   "n": 690,
+   "rho": -0.010272092672748848,
+   "ci": 0.07477866418421854,
    "backtest": -0.0053,
    "weight": 0.05
   },
   {
    "key": "l5",
    "label": "Pts L5",
-   "n": 670,
-   "rho": -0.014878781241466854,
-   "ci": 0.0758915030809119,
+   "n": 672,
+   "rho": -0.013688781865296101,
+   "ci": 0.07577797795665178,
    "backtest": -0.022,
    "weight": 0.15
   }
@@ -274,8 +274,8 @@
  },
  "recent_bias": {
   "n": 300,
-  "diff": -2.358000000000004,
-  "z": -3.474142447060723
+  "diff": -2.299999999999997,
+  "z": -3.38978237070355
  },
  "days": [
   {
@@ -293,9 +293,9 @@
   {
    "date": "2026-12-15",
    "rows": 4,
-   "graded": 2,
+   "graded": 4,
    "proj": 115.5,
-   "pts": 115.0,
+   "pts": 115.25,
    "red_n": 0,
    "red_under": 0,
    "edge_n": 0,
@@ -453,12 +453,12 @@
    "key": "ranking-drop",
    "level": "action",
    "title": "The score is ranking games worse than the backtest",
-   "body": "Season-to-date ranking accuracy against the book line is 46.3% (95% range 42.0%\u201350.6%, n=688). The backtest's worst season was 63.0%. Something changed: league scoring, a broken input, or weights that no longer fit. See the Inputs table on the monitor page."
+   "body": "Season-to-date ranking accuracy against the book line is 46.4% (95% range 42.1%\u201350.7%, n=690). The backtest's worst season was 63.0%. Something changed: league scoring, a broken input, or weights that no longer fit. See the Inputs table on the monitor page."
   },
   {
    "key": "projection-bias",
    "level": "watch",
-   "title": "Projections are running high by 2.4 points",
+   "title": "Projections are running high by 2.3 points",
    "body": "Over the last 300 graded team-games, teams averaged 111.2 points against 113.5 projected. League scoring may have shifted. The board's league average updates as games are played, so this often fixes itself; if it persists two weeks, the projection shrink in model.json should be refit."
   }
  ]
