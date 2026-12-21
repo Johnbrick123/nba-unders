@@ -4,7 +4,7 @@
  "graded": 778,
  "lined": 774,
  "today": "2026-12-21",
- "built": "2026-12-21 15:00",
+ "built": "2026-12-21 16:41",
  "model_version": 2,
  "weights": {
   "off": 0.15,
@@ -282,7 +282,7 @@
    "date": "2026-12-21",
    "rows": 20,
    "graded": 0,
-   "proj": 113.165,
+   "proj": 113.13,
    "pts": null,
    "red_n": 0,
    "red_under": 0,
