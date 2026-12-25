@@ -1,10 +1,10 @@
 {
  "season": "2026-27",
- "logged": 834,
+ "logged": 844,
  "graded": 834,
  "lined": 830,
- "today": "2026-12-24",
- "built": "2026-12-24 14:32",
+ "today": "2026-12-25",
+ "built": "2026-12-25 00:59",
  "model_version": 2,
  "weights": {
   "off": 0.15,
@@ -279,6 +279,18 @@
  },
  "days": [
   {
+   "date": "2026-12-25",
+   "rows": 10,
+   "graded": 0,
+   "proj": 112.62,
+   "pts": null,
+   "red_n": 0,
+   "red_under": 0,
+   "edge_n": 0,
+   "edge_under": 0,
+   "no_line": 0
+  },
+  {
    "date": "2026-12-23",
    "rows": 30,
    "graded": 30,
@@ -433,21 +445,9 @@
    "edge_n": 0,
    "edge_under": 0,
    "no_line": 0
-  },
-  {
-   "date": "2026-12-10",
-   "rows": 26,
-   "graded": 26,
-   "proj": 113.82692307692308,
-   "pts": 113.6923076923077,
-   "red_n": 2,
-   "red_under": 0,
-   "edge_n": 0,
-   "edge_under": 0,
-   "no_line": 0
   }
  ],
- "games_today": 0,
+ "games_today": 5,
  "alerts": [
   {
    "key": "ranking-drop",
