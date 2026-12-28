@@ -1,20 +1,20 @@
 {
- "date": "2026-12-15",
- "data_through": "2026-12-14",
- "current_n": 762,
- "model_version": 1,
+ "date": "2026-12-21",
+ "data_through": "2026-12-20",
+ "current_n": 850,
+ "model_version": 2,
  "current": {
-  "off": 0.2,
-  "def": 0.25,
+  "off": 0.15,
+  "def": 0.3,
   "pace": 0.25,
   "fatigue": 0.05,
   "oppFatigue": 0.05,
-  "avail": 0.1,
-  "l5": 0.1
+  "avail": 0.05,
+  "l5": 0.15
  },
  "target": {
-  "off": 0.15,
-  "def": 0.3,
+  "off": 0.2,
+  "def": 0.25,
   "pace": 0.25,
   "fatigue": 0.05,
   "oppFatigue": 0.05,
@@ -22,8 +22,8 @@
   "l5": 0.15
  },
  "candidate": {
-  "off": 0.15,
-  "def": 0.3,
+  "off": 0.2,
+  "def": 0.25,
   "pace": 0.25,
   "fatigue": 0.05,
   "oppFatigue": 0.05,
@@ -31,31 +31,23 @@
   "l5": 0.15
  },
  "metrics": {
-  "val_n": 578,
-  "val_cur": 0.6456,
-  "val_new": 0.6487,
-  "val_target": 0.6487,
-  "prev_cur": 0.6685,
-  "prev_new": 0.6672
+  "val_n": 572,
+  "val_cur": 0.646,
+  "val_new": 0.6429,
+  "val_target": 0.6429,
+  "prev_cur": 0.6672,
+  "prev_new": 0.6632
  },
  "measured": {
-  "home": 1.0082,
-  "away": 0.9863,
-  "fatigueK": 0.0343,
-  "oppFatigueK": 0.0247,
-  "availK": 0.0802,
-  "sdTeam": 11.68,
-  "sdGame": 18.88
+  "home": 1.0081,
+  "away": 0.9864,
+  "fatigueK": 0.0344,
+  "oppFatigueK": 0.0245,
+  "availK": 0.0804,
+  "sdTeam": 11.66,
+  "sdGame": 18.85
  },
- "decision": "changed",
- "reason": "Recent 578 games: ranking accuracy 0.646 \u2192 0.649; last season 0.668 \u2192 0.667.",
- "alerts": [
-  {
-   "key": "model-v2",
-   "level": "info",
-   "sticky": true,
-   "title": "Model updated to v2",
-   "body": "Weights changed from off 20%, def 25%, pace 25%, fatigue 5%, oppFatigue 5%, avail 10%, l5 10% to off 15%, def 30%, pace 25%, fatigue 5%, oppFatigue 5%, avail 5%, l5 15%. Recent 578 games: ranking accuracy 0.646 \u2192 0.649; last season 0.668 \u2192 0.667. To undo, revert the commit that changed model.json, or edit its weights back."
-  }
- ]
+ "decision": "waiting",
+ "reason": "Last change was 6 days ago; changes need 28 days apart.",
+ "alerts": []
 }
