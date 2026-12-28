@@ -1,7 +1,7 @@
 {
- "date": "2026-12-21",
- "data_through": "2026-12-20",
- "current_n": 850,
+ "date": "2026-12-28",
+ "data_through": "2026-12-27",
+ "current_n": 956,
  "model_version": 2,
  "current": {
   "off": 0.15,
@@ -31,23 +31,23 @@
   "l5": 0.15
  },
  "metrics": {
-  "val_n": 572,
-  "val_cur": 0.646,
-  "val_new": 0.6429,
-  "val_target": 0.6429,
+  "val_n": 580,
+  "val_cur": 0.6379,
+  "val_new": 0.6347,
+  "val_target": 0.6347,
   "prev_cur": 0.6672,
   "prev_new": 0.6632
  },
  "measured": {
-  "home": 1.0081,
+  "home": 1.0079,
   "away": 0.9864,
-  "fatigueK": 0.0344,
+  "fatigueK": 0.0349,
   "oppFatigueK": 0.0245,
-  "availK": 0.0804,
-  "sdTeam": 11.66,
-  "sdGame": 18.85
+  "availK": 0.0801,
+  "sdTeam": 11.67,
+  "sdGame": 18.84
  },
  "decision": "waiting",
- "reason": "Last change was 6 days ago; changes need 28 days apart.",
+ "reason": "Last change was 13 days ago; changes need 28 days apart.",
  "alerts": []
 }
