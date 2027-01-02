@@ -4,7 +4,7 @@
  "graded": 952,
  "lined": 948,
  "today": "2027-01-02",
- "built": "2027-01-02 01:15",
+ "built": "2027-01-02 13:57",
  "model_version": 2,
  "weights": {
   "off": 0.15,
@@ -282,7 +282,7 @@
    "date": "2027-01-02",
    "rows": 20,
    "graded": 0,
-   "proj": 113.67,
+   "proj": 113.69000000000001,
    "pts": null,
    "red_n": 0,
    "red_under": 0,
